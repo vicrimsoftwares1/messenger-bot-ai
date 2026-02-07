@@ -1,0 +1,5 @@
+```# Initialize git (if not already done) git init
+
+# Create .gitignore to exclude sensitive files
+Add these lines to `.gitignore`:nano .gitignore ``` ``` Add these lines to `.gitignore`: ``` venv/ .env __pycache__/ *.pyc .DS_Store venv/ .env __pycache__/ *.pyc
+.DS_Store
